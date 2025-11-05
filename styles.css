@@ -1,0 +1,72 @@
+:root {
+    --bg: #0f172a;
+    --surface: #111827;
+    --text: #e5e7eb;
+    --muted: #94a3b8;
+    --accent: #60a5fa;
+    --accent-contrast: #0b1220;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+    color: var(--text);
+    background: linear-gradient(180deg, var(--bg), var(--surface));
+    line-height: 1.6;
+}
+
+.container { width: 100%; max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+
+.site-header { position: sticky; top: 0; z-index: 100; background: rgba(15,23,42,0.85); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(148,163,184,0.2); }
+.header-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font-weight: 700; letter-spacing: 0.5px; }
+
+.main-nav ul { display: flex; list-style: none; margin: 0; padding: 0; gap: 20px; }
+.main-nav a { color: var(--text); text-decoration: none; padding: 8px 4px; display: inline-block; }
+.main-nav a:hover, .main-nav a:focus { color: var(--accent); }
+
+.has-mega { position: relative; }
+.has-mega:focus-within .mega-menu,
+.has-mega:hover .mega-menu { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.mega-menu { position: absolute; left: 0; top: 100%; width: 760px; background: #0b1220; border: 1px solid rgba(148,163,184,0.25); border-radius: 10px; padding: 16px; margin-top: 10px; opacity: 0; transform: translateY(8px); transition: 180ms ease; pointer-events: none; }
+.mega-layout { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; align-items: stretch; }
+.mega-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.mega-item { background: rgba(255,255,255,0.04); padding: 10px 12px; border-radius: 8px; border: 1px solid rgba(148,163,184,0.15); color: var(--text); text-decoration: none; }
+.mega-item:hover, .mega-item:focus { border-color: var(--accent); color: var(--accent); }
+
+.mega-preview { position: relative; border: 1px solid rgba(148,163,184,0.15); border-radius: 10px; overflow: hidden; background: rgba(255,255,255,0.03); display: grid; grid-template-rows: 1fr auto; }
+.mega-preview-image { background: radial-gradient(400px 160px at 40% 10%, rgba(96,165,250,0.18), transparent), linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.02)); min-height: 160px; background-size: cover; background-position: center; }
+.mega-preview-caption { padding: 8px 10px; font-size: 12px; color: var(--muted); border-top: 1px solid rgba(148,163,184,0.12); }
+
+.hero { padding: 80px 0; text-align: center; background: radial-gradient(800px 300px at 50% -20%, rgba(96,165,250,0.25), transparent); }
+.hero h1 { margin: 0 0 12px; font-size: 40px; line-height: 1.15; }
+.hero p { margin: 0 0 20px; color: var(--muted); }
+.cta { display: inline-block; background: var(--accent); color: var(--accent-contrast); padding: 12px 18px; border-radius: 10px; text-decoration: none; font-weight: 600; }
+.cta:hover { filter: brightness(1.05); }
+
+.section { padding: 56px 0; }
+.section h2 { margin-top: 0; margin-bottom: 12px; font-size: 28px; }
+
+.about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 8px; }
+.card { background: rgba(255,255,255,0.04); border: 1px solid rgba(148,163,184,0.15); border-radius: 12px; padding: 16px; }
+
+.secondary-cta { margin-top: 16px; }
+.button { display: inline-block; border: 1px solid var(--accent); color: var(--accent); text-decoration: none; padding: 10px 14px; border-radius: 10px; }
+.button:hover { background: rgba(96,165,250,0.1); }
+
+.machines-list, .partners-list, .reports-list { columns: 2; column-gap: 24px; padding-left: 18px; }
+
+.site-footer { border-top: 1px solid rgba(148,163,184,0.2); padding: 20px 0; color: var(--muted); text-align: center; }
+
+@media (max-width: 800px) {
+    .cards { grid-template-columns: 1fr; }
+    .about-grid { grid-template-columns: 1fr; }
+    .mega-menu { width: min(92vw, 760px); }
+    .mega-layout { grid-template-columns: 1fr; }
+    .machines-list, .partners-list, .reports-list { columns: 1; }
+}
+
+

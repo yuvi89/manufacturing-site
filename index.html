@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Small Scale Manufacturing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div class="logo">SSM</div>
+            <nav class="main-nav" aria-label="Primary">
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li class="has-mega">
+                        <a href="#business" aria-haspopup="true" aria-expanded="false">Business</a>
+                        <div class="mega-menu" role="menu" aria-label="Business Menu">
+                            <div class="mega-layout">
+                                <div class="mega-grid" aria-label="Business items">
+                                    <a href="#business" class="mega-item" data-image="assets/press-components.jpg">Manufacturing press components</a>
+                                    <a href="#business" class="mega-item" data-image="assets/die-making.jpg">Die making</a>
+                                    <a href="#business" class="mega-item" data-image="assets/hand-press.jpg">Hand press</a>
+                                    <a href="#business" class="mega-item" data-image="assets/power-press.jpg">Power press</a>
+                                    <a href="#business" class="mega-item" data-image="assets/tuning-components.jpg">Tuning Components</a>
+                                    <a href="#business" class="mega-item" data-image="assets/tools-dies.jpg">Tools & Dies</a>
+                                </div>
+                                <div class="mega-preview" aria-hidden="true">
+                                    <div class="mega-preview-image" role="img" aria-label="Business preview"></div>
+                                    <div class="mega-preview-caption">Hover an item to preview</div>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="#partners">Partners</a></li>
+                    <li><a href="#machines">Machines</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#reports">Reports</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <h1>Precision Manufacturing for Your Business</h1>
+                <p>Press components, Tuning Components, Tools & Dies — delivered with quality.</p>
+                <a class="cta" href="#business">Manufacturing press components</a>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="container">
+                <h2>About Us</h2>
+                <div class="about-grid">
+                    <div>
+                        <h3>Journey</h3>
+                        <p>From humble beginnings to trusted supplier status, we focus on precision and reliability across every stage of the manufacturing journey.</p>
+                    </div>
+                    <div>
+                        <h3>Leadership</h3>
+                        <p>Our leadership team brings decades of hands-on shop-floor and quality management experience.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="business" class="section">
+            <div class="container">
+                <h2>Business</h2>
+                <div class="cards">
+                    <article class="card"><h3>Press components</h3><p>High-precision components for diverse applications.</p></article>
+                    <article class="card"><h3>Tuning Components</h3><p>Custom and standard tuning parts to spec.</p></article>
+                    <article class="card"><h3>Tools & Dies</h3><p>Durable tools and dies engineered for uptime.</p></article>
+                </div>
+                <div class="secondary-cta">
+                    <a class="button" href="#machines">See our machine capabilities</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="machines" class="section">
+            <div class="container">
+                <h2>Machines</h2>
+                <ul class="machines-list">
+                    <li>Power press — 30 ton</li>
+                    <li>Power press — 20 ton</li>
+                    <li>Power press — 15 ton</li>
+                    <li>Power press — 10 ton</li>
+                    <li>Hand press — 04 nos</li>
+                    <li>Toggle press — 08 nos</li>
+                    <li>Tapping machine — 01 no</li>
+                    <li>Surface grinding — 01 no</li>
+                    <li>Drilling machine — 02 nos</li>
+                    <li>Weighing scale — 01 no (150kg capacity)</li>
+                    <li>Hand shearing — 01 no</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="partners" class="section">
+            <div class="container">
+                <h2>Business Partners</h2>
+                <ul class="partners-list">
+                    <li>Raj Engineering</li>
+                    <li>Integrated Systems</li>
+                    <li>Priya Enterprises</li>
+                    <li>K.R. Industries</li>
+                    <li>Navrathna Engineering</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p>Email: <a href="mailto:karthikks.2127@gmail.com">karthikks.2127@gmail.com</a></p>
+                <p>Alternate Email: <a href="mailto:karthik.k.s65@yahoo.com">karthik.k.s65@yahoo.com</a></p>
+                <p>GST No: 29ALTPK4282C1ZR</p>
+                <p>No. 12178, "B" Cross, Behind Minerva Mills, Gopalpuram, Magadi Road, Bangalore - 560 023</p>
+                <p>Phone: <a href="tel:+91XXXXXXXXXX">+91 XXXXXXXXXX</a></p>
+            </div>
+        </section>
+
+        <section id="reports" class="section">
+            <div class="container">
+                <h2>Quarterly Reports</h2>
+                <ul class="reports-list">
+                    <li>Q1 Report — Coming soon</li>
+                    <li>Q2 Report — Coming soon</li>
+                    <li>Q3 Report — Coming soon</li>
+                    <li>Q4 Report — Coming soon</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>© <span id="year"></span> Small Scale Manufacturing. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
+
+
